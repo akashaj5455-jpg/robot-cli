@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+debug_*.py
+list_models.py
